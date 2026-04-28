@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Facilities — Agile Ballers Tennis Club</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/css/facility.css" />
+  </head>
+
+  <body>
+    <!--NAVBAR-->
+    <nav class="navbar" id="navbar">
+      <div class="container">
+        <a href="index.html" class="nav-brand">
+          <div class="nav-logo" style="width: 110px">
+            <img
+              src="/media/AB_outlined.png"
+              alt="Tennis ball icon"
+              class="nav-logo-icon"
+            />
+          </div>
+          <span class="nav-name">Agile Ballers</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="program.html">Programs</a></li>
+          <li><a href="facility.html" class="active">Facilities</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-cta-wrap">
+          <a href="contact.html" class="nav-cta">Join now</a>
+        </div>
+        <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <nav class="nav-mobile" id="nav-mobile">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="program.html">Programs</a>
+        <a href="facility.html">Facilities</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" style="color: var(--yellow); font-weight: 700"
+          >Join now &rarr;</a
+        >
+      </nav>
+    </nav>
+
+    <!--HERO-->
+    <section class="hero">
+      <svg
+        class="hero-pattern"
+        viewBox="0 0 500 480"
+        fill="none"
+        aria-hidden="true"
+      >
+        <circle cx="400" cy="240" r="220" stroke="white" stroke-width="95" />
+        <circle cx="400" cy="240" r="145" stroke="white" stroke-width="2" />
+        <line
+          x1="400"
+          y1="10"
+          x2="400"
+          y2="470"
+          stroke="white"
+          stroke-width="2"
+        />
+        <line
+          x1="160"
+          y1="240"
+          x2="500"
+          y2="240"
+          stroke="white"
+          stroke-width="2"
+        />
+        <rect
+          x="210"
+          y="80"
+          width="260"
+          height="320"
+          stroke="white"
+          stroke-width="2"
+        />
+      </svg>
+
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span style="color: rgba(255, 255, 255, 0.5)">Facilities</span>
+        </div>
+
+        <h1 class="hero-title">
+          Courts built for<br /><span class="accent">serious players.</span>
+        </h1>
+
+        <p class="hero-sub">
+          Four professional courts, floodlit for evening sessions, with a fully
+          equipped clubhouse and everything you need to play your best game in
+          Gaborone.
+        </p>
+
+        <div class="hero-stat-row">
+          <div class="hero-stat">
+            <div class="stat-num">4</div>
+            <div class="stat-label">Tennis courts</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-num">2</div>
+            <div class="stat-label">Surface types</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-num">6am</div>
+            <div class="stat-label">Opens daily</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-num">10pm</div>
+            <div class="stat-label">Closes weekdays</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--BENTO GALLERY -->
+    <section class="gallery">
+      <div class="container">
+        <div class="section-label">Court gallery</div>
+        <h2 class="section-title">See the facilities</h2>
+        <p class="section-sub">
+          From hard courts to clay, our facilities are maintained to the highest
+          standard year-round.
+        </p>
+
+        <div class="bento">
+          <!-- Cell 1 — main courts (large) -->
+          <div
+            class="bento-cell bc-1 reveal"
+            style="background-image: url(/media/6.jpeg)"
+          >
+            <div class="bc-label">
+              <div class="bc-label-title">Courts 1 &amp; 2 — Hard court</div>
+              <div class="bc-label-sub">
+                Floodlit &middot; Competition standard &middot; ITF rated
+              </div>
+            </div>
+          </div>
+
+          <!-- Cell 2 — clay court -->
+          <div
+            class="bento-cell bc-2 reveal"
+            style="
+              background-image: url(/media/5.jpeg);
+              background-size: cover;
+              background-position: center;
+              background-repeat: no-repeat;
+            "
+          >
+            <div class="bc-label">
+              <div class="bc-label-title">Court 3 — Clay surface</div>
+              <div class="bc-label-sub">Training &amp; junior sessions</div>
+            </div>
+          </div>
+
+          <!-- Cell 3 — clubhouse -->
+          <div class="bento-cell bc-3 reveal">
+            <svg class="bc-pattern" viewBox="0 0 320 210" fill="none">
+              <rect
+                x="30"
+                y="15"
+                width="260"
+                height="180"
+                stroke="white"
+                stroke-width="1.5"
+              />
+              <line
+                x1="160"
+                y1="15"
+                x2="160"
+                y2="195"
+                stroke="white"
+                stroke-width="1.5"
+              />
+              <line
+                x1="30"
+                y1="107"
+                x2="290"
+                y2="107"
+                stroke="white"
+                stroke-width="1"
+              />
+            </svg>
+            <div class="bc-ph">
+              <div
+                class="bc-ph-icon"
+                style="
+                  background: rgba(249, 168, 37, 0.15);
+                  border: 1.5px solid rgba(249, 168, 37, 0.25);
+                "
+              >
+                <i
+                  class="fas fa-image"
+                  style="color: rgba(249, 168, 37, 0.5)"
+                ></i>
+              </div>
+              <span class="bc-ph-label" style="color: rgba(255, 255, 255, 0.25)"
+                >Clubhouse photo</span
+              >
+            </div>
+            <div class="bc-label">
+              <div class="bc-label-title">Clubhouse</div>
+              <div class="bc-label-sub">Lounge, café &amp; pro shop</div>
+            </div>
+          </div>
+
+          <!-- Cell 4 — floodlights -->
+          <div
+            class="bento-cell bc-4 reveal"
+            style="background-image: url(/media/4.jpeg)"
+          >
+            <div class="bc-label">
+              <div class="bc-label-title">Floodlit courts</div>
+              <div class="bc-label-sub">All 4 courts lit until 10pm</div>
+            </div>
+          </div>
+
+          <!-- Cell 5 — court 4 -->
+          <div
+            class="bento-cell bc-5 reveal"
+            style="
+              background-image: url(/media/7.jpeg);
+              background-position: contain;
+              background-size: cover;"
+          >
+            <div class="bc-label">
+              <div class="bc-label-title">Court 4 — Multi-use</div>
+              <div class="bc-label-sub">Doubles &amp; group sessions</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--COURT SPECS-->
+    <section class="specs">
+      <div class="container">
+        <div class="section-label">Specifications</div>
+        <h2 class="section-title">Court specifications</h2>
+        <p class="section-sub">
+          All courts are maintained to ITF standards and inspected monthly by
+          our dedicated facilities team.
+        </p>
+
+        <div class="specs-grid">
+          <div class="spec-card reveal">
+            <div class="spec-icon"><i class="fas fa-table-tennis"></i></div>
+            <div>
+              <div class="spec-name">Courts 1 &amp; 2 — Hard Court</div>
+              <p class="spec-detail">
+                Acrylic hard surface on concrete base. 23.77m &times; 10.97m.
+                ITF Category 3 pace rating. Suitable for all play styles.
+                Floodlit until 10pm on weekdays and Saturdays.
+              </p>
+              <span class="spec-tag">Competition standard</span>
+            </div>
+          </div>
+
+          <div class="spec-card reveal">
+            <div class="spec-icon"><i class="fas fa-leaf"></i></div>
+            <div>
+              <div class="spec-name">Court 3 — Clay Surface</div>
+              <p class="spec-detail">
+                Red clay surface on crushed brick base. Slower pace ideal for
+                developing technique and footwork. Used primarily for junior
+                training sessions and adult group coaching.
+              </p>
+              <span class="spec-tag">Training preferred</span>
+            </div>
+          </div>
+
+          <div class="spec-card reveal">
+            <div class="spec-icon">
+              <i class="fas fa-expand-arrows-alt"></i>
+            </div>
+            <div>
+              <div class="spec-name">Court 4 — Multi-Use</div>
+              <p class="spec-detail">
+                Hard surface with dual-line markings for both singles and
+                doubles play. Used for group sessions, team training, and social
+                events. Wider format accommodates larger groups.
+              </p>
+              <span class="spec-tag">Group sessions</span>
+            </div>
+          </div>
+
+          <div class="spec-card reveal">
+            <div class="spec-icon"><i class="fas fa-building"></i></div>
+            <div>
+              <div class="spec-name">Clubhouse &amp; Amenities</div>
+              <p class="spec-detail">
+                Fully equipped changing rooms with showers, a members' lounge
+                with seating, a café serving light meals and refreshments, and
+                an on-site pro shop stocking equipment and apparel.
+              </p>
+              <span class="spec-tag">Full amenities</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--AMENITIES-->
+    <section class="amenities">
+      <div class="container">
+        <div class="section-label">What's included</div>
+        <h2 class="section-title">Club amenities</h2>
+        <p class="section-sub">
+          Everything you need for a great session — before, during, and after
+          you play.
+        </p>
+
+        <div class="amenities-grid">
+          <div class="amenity-card reveal">
+            <div class="amenity-icon"><i class="fas fa-shower"></i></div>
+            <div>
+              <div class="amenity-title">Changing rooms &amp; showers</div>
+              <p class="amenity-text">
+                Separate male and female changing facilities with hot showers
+                and secure lockers.
+              </p>
+            </div>
+          </div>
+          <div class="amenity-card reveal">
+            <div class="amenity-icon"><i class="fas fa-coffee"></i></div>
+            <div>
+              <div class="amenity-title">Members' café</div>
+              <p class="amenity-text">
+                Light meals, snacks, and refreshments available throughout the
+                day.
+              </p>
+            </div>
+          </div>
+          <div class="amenity-card reveal">
+            <div class="amenity-icon"><i class="fas fa-store"></i></div>
+            <div>
+              <div class="amenity-title">Pro shop</div>
+              <p class="amenity-text">
+                Rackets, strings, grips, apparel, and accessories from leading
+                brands.
+              </p>
+            </div>
+          </div>
+          <div class="amenity-card reveal">
+            <div class="amenity-icon"><i class="fas fa-parking"></i></div>
+            <div>
+              <div class="amenity-title">Free parking</div>
+              <p class="amenity-text">
+                Ample secure parking available on-site for all members and
+                visitors.
+              </p>
+            </div>
+          </div>
+          <div class="amenity-card reveal">
+            <div class="amenity-icon"><i class="fas fa-wifi"></i></div>
+            <div>
+              <div class="amenity-title">Free Wi-Fi</div>
+              <p class="amenity-text">
+                High-speed internet available throughout the clubhouse and
+                terrace area.
+              </p>
+            </div>
+          </div>
+          <div class="amenity-card reveal">
+            <div class="amenity-icon"><i class="fas fa-lightbulb"></i></div>
+            <div>
+              <div class="amenity-title">Floodlit courts</div>
+              <p class="amenity-text">
+                All four courts are fully floodlit for evening and night
+                sessions until 10pm.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--HOURS + MAP-->
+    <section class="visit">
+      <div class="container">
+        <div class="section-label">Visit us</div>
+        <h2 class="section-title">Opening hours &amp; location</h2>
+
+        <div class="hm-grid">
+          <!-- Opening hours -->
+          <div class="hours-card reveal">
+            <div class="hours-card-title">
+              <div class="hours-title-icon"><i class="far fa-clock"></i></div>
+              Opening hours
+            </div>
+
+            <div class="hours-row">
+              <span class="hours-day">Monday &ndash; Friday</span>
+              <div class="hours-right">
+                <span class="hours-time">06:00 &ndash; 22:00</span>
+                <span class="badge badge-open">Open</span>
+              </div>
+            </div>
+            <div class="hours-row">
+              <span class="hours-day">Saturday</span>
+              <div class="hours-right">
+                <span class="hours-time">07:00 &ndash; 20:00</span>
+                <span class="badge badge-open">Open</span>
+              </div>
+            </div>
+            <div class="hours-row">
+              <span class="hours-day">Sunday</span>
+              <div class="hours-right">
+                <span class="hours-time">08:00 &ndash; 18:00</span>
+                <span class="badge badge-limited">Limited</span>
+              </div>
+            </div>
+            <div class="hours-row">
+              <span class="hours-day">Public holidays</span>
+              <div class="hours-right">
+                <span class="hours-time">09:00 &ndash; 15:00</span>
+                <span class="badge badge-limited">Limited</span>
+              </div>
+            </div>
+            <div class="hours-row">
+              <span class="hours-day">Christmas Day</span>
+              <div class="hours-right">
+                <span class="hours-time">Closed</span>
+                <span class="badge badge-closed">Closed</span>
+              </div>
+            </div>
+
+            <div class="hours-note">
+              <i
+                class="fas fa-info-circle"
+                style="color: var(--green-main); margin-right: 6px"
+              ></i>
+              Court booking is available online or at the front desk. Members
+              can book up to 7 days in advance. Walk-in play is subject to
+              availability.
+            </div>
+          </div>
+
+          <!-- Map -->
+          <div class="map-card reveal">
+            <div class="map-embed-wrap">
+              <!-- Embedded Google Map — Gaborone, Botswana -->
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57792.88453528765!2d25.8814739!3d-24.6540!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1ebf5e1d8aef3725%3A0xca1e9d0e0aef1a91!2sGaborone%2C%20Botswana!5e0!3m2!1sen!2sbw!4v1700000000000"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Agile Ballers Tennis Club location map"
+              ></iframe>
+              <!-- placeholder shown behind iframe if blocked -->
+              <div class="map-placeholder">
+                <div class="map-pin-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <span class="map-ph-label">Map loading...</span>
+              </div>
+            </div>
+
+            <div class="map-footer">
+              <div class="map-address">
+                <i class="fas fa-map-marker-alt"></i>
+                <span
+                  >Plot 12345, Broadhurst Industrial,<br />Gaborone,
+                  Botswana</span
+                >
+              </div>
+              <a
+                href="https://maps.google.com/?q=Gaborone,Botswana"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="map-btn"
+              >
+                <i class="fas fa-directions"></i> Get directions
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--CTA STRIP-->
+    <div class="cta-strip">
+      <div class="container">
+        <div>
+          <div class="cta-strip-text">Want to see the courts in person?</div>
+          <div class="cta-strip-sub">
+            Book a free tour or come watch a session — no commitment needed.
+          </div>
+        </div>
+        <a href="contact.html" class="btn btn-dark">Contact us</a>
+      </div>
+    </div>
+
+    <!--FOOTER-->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand-name">Agile Ballers</div>
+            <p class="footer-brand-desc">
+              Gaborone's home of tennis. Building champions, one rally at a time
+              since 2018.
+            </p>
+          </div>
+          <div>
+            <div class="footer-col-title">Navigate</div>
+            <a href="index.html" class="footer-link">Home</a>
+            <a href="about.html" class="footer-link">About</a>
+            <a href="program.html" class="footer-link">Programs</a>
+            <a href="facility.html" class="footer-link">Facilities</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </div>
+          <div>
+            <div class="footer-col-title">Membership</div>
+            <a href="program.html" class="footer-link">Junior plan</a>
+            <a href="program.html" class="footer-link">Adult plan</a>
+            <a href="program.html" class="footer-link">Elite plan</a>
+          </div>
+          <div>
+            <div class="footer-col-title">Contact</div>
+            <span class="footer-link">Gaborone, Botswana</span>
+            <a href="#" class="footer-link"
+              >info@agileballers.bw</a
+            >
+            <a href="#" class="footer-link">+267 71 000 000</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span class="footer-copy"
+            >&copy; 2026 Agile Ballers Tennis Club. All rights reserved.</span
+          >
+          <div class="footer-socials">
+            <a href="#" class="footer-social" aria-label="Facebook"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" class="footer-social" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" class="footer-social" aria-label="Twitter"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a href="#" class="footer-social" aria-label="WhatsApp"
+              ><i class="fab fa-whatsapp"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!--JAVASCRIPT-->
+    <script>
+      // Navbar scroll shadow
+      const navbar = document.getElementById("navbar");
+      window.addEventListener("scroll", () => {
+        navbar.classList.toggle("scrolled", window.scrollY > 20);
+      });
+
+      // Hamburger menu
+      const hamburger = document.getElementById("hamburger");
+      const navMobile = document.getElementById("nav-mobile");
+      hamburger.addEventListener("click", () => {
+        navMobile.classList.toggle("open");
+      });
+
+      // Scroll reveal
+      const revealEls = document.querySelectorAll(".reveal");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const siblings =
+                entry.target.parentElement.querySelectorAll(".reveal");
+              const idx = Array.from(siblings).indexOf(entry.target);
+              entry.target.style.transitionDelay = `${idx * 80}ms`;
+              entry.target.classList.add("visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1 },
+      );
+
+      revealEls.forEach((el) => observer.observe(el));
+    </script>
+  </body>
+</html>

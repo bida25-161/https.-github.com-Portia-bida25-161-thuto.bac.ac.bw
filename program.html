@@ -1,0 +1,630 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Programs — Agile Ballers Tennis Club</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/css/program.css" />
+  </head>
+
+  <body>
+    <!--NAVBAR-->
+    <nav class="navbar" id="navbar">
+      <div class="container">
+        <a href="index.html" class="nav-brand">
+          <div class="nav-logo" style="width: 110px">
+            <img
+              src="/media/AB_outlined.png"
+              alt="Tennis ball icon"
+              class="nav-logo-icon"
+            />
+          </div>
+          <span class="nav-name">Agile Ballers</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="program.html" class="active">Programs</a></li>
+          <li><a href="facility.html">Facilities</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-cta-wrap">
+          <a href="contact.html" class="nav-cta">Join now</a>
+        </div>
+        <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <nav class="nav-mobile" id="nav-mobile">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="program.html">Programs</a>
+        <a href="facility.html">Facilities</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" style="color: var(--yellow); font-weight: 700"
+          >Join now &rarr;</a
+        >
+      </nav>
+    </nav>
+
+    <!--HERO-->
+    <section class="hero">
+      <svg
+        class="hero-pattern"
+        viewBox="0 0 500 480"
+        fill="none"
+        aria-hidden="true"
+      >
+        <circle cx="400" cy="240" r="220" stroke="white" stroke-width="95" />
+        <circle cx="400" cy="240" r="145" stroke="white" stroke-width="2" />
+        <line
+          x1="400"
+          y1="10"
+          x2="400"
+          y2="470"
+          stroke="white"
+          stroke-width="2"
+        />
+        <line
+          x1="160"
+          y1="240"
+          x2="500"
+          y2="240"
+          stroke="white"
+          stroke-width="2"
+        />
+        <rect
+          x="210"
+          y="80"
+          width="260"
+          height="320"
+          stroke="white"
+          stroke-width="2"
+        />
+      </svg>
+
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span style="color: rgba(255, 255, 255, 0.5)">Programs</span>
+        </div>
+
+        <h1 class="hero-title">
+          Find the program<br />that fits <span class="accent">your game.</span>
+        </h1>
+
+        <p class="hero-sub">
+          Whether you're picking up a racket for the first time or training to
+          compete, we have a structured programme designed for your level and
+          ambition.
+        </p>
+
+        <div class="hero-pills">
+          <div class="pill pill-junior">
+            <div class="pill-dot"></div>
+            Junior — Ages 8–18
+          </div>
+          <div class="pill pill-adult">
+            <div class="pill-dot"></div>
+            Adult — All levels
+          </div>
+          <div class="pill pill-elite">
+            <div class="pill-dot"></div>
+            Elite — Competitive
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--PROGRAM CARD-->
+    <section class="programs">
+      <div class="container">
+        <div class="section-label">Training programmes</div>
+        <h2 class="section-title">Choose your level</h2>
+        <p class="section-sub">
+          All programmes are run year-round by certified coaches with flexible
+          session scheduling to fit your lifestyle.
+        </p>
+
+        <div class="programs-grid">
+          <!-- Junior -->
+          <div class="prog-card reveal">
+            <div class="prog-header">
+              <div class="prog-tag">Junior</div>
+              <div class="prog-icon"><i class="fas fa-child"></i></div>
+              <div class="prog-name">Junior Programme</div>
+              <div class="prog-ages">Ages 8–18 years</div>
+            </div>
+            <div class="prog-body">
+              <p class="prog-desc">
+                Our junior programme focuses on building a strong technical
+                foundation, developing physical coordination, and instilling a
+                love for the sport from an early age.
+              </p>
+              <div class="prog-features">
+                <div class="prog-feature">
+                  <div class="prog-check"><i class="fas fa-check"></i></div>
+                  3 sessions per week
+                </div>
+                <div class="prog-feature">
+                  <div class="prog-check"><i class="fas fa-check"></i></div>
+                  All equipment provided
+                </div>
+                <div class="prog-feature">
+                  <div class="prog-check"><i class="fas fa-check"></i></div>
+                  Holiday camps included
+                </div>
+                <div class="prog-feature">
+                  <div class="prog-check"><i class="fas fa-check"></i></div>
+                  Progress reports for parents
+                </div>
+              </div>
+              <div class="prog-price-row">
+                <span class="prog-price">P150</span>
+                <span class="prog-per">/ month</span>
+              </div>
+              <button
+                class="prog-btn prog-btn-outline"
+                onclick="window.location = 'contact.html'"
+              >
+                Enrol now
+              </button>
+            </div>
+          </div>
+
+          <!-- Adult (featured) -->
+          <div class="prog-card featured reveal">
+            <div class="prog-header">
+              <div class="prog-tag">Adult &mdash; Most Popular</div>
+              <div class="prog-icon"><i class="fas fa-user"></i></div>
+              <div class="prog-name">Adult Programme</div>
+              <div class="prog-ages">
+                Ages 18+ &middot; Beginner to Intermediate
+              </div>
+            </div>
+            <div class="prog-body">
+              <p class="prog-desc">
+                Designed for working adults who want to play regularly, improve
+                their game, and be part of an active social tennis community in
+                Gaborone.
+              </p>
+              <div class="prog-features">
+                <div class="prog-feature">
+                  <div class="prog-check"><i class="fas fa-check"></i></div>
+                  Unlimited court access
+                </div>
+                <div class="prog-feature">
+                  <div class="prog-check"><i class="fas fa-check"></i></div>
+                  Group coaching sessions
+                </div>
+                <div class="prog-feature">
+                  <div class="prog-check"><i class="fas fa-check"></i></div>
+                  Tournament entry included
+                </div>
+                <div class="prog-feature">
+                  <div class="prog-check"><i class="fas fa-check"></i></div>
+                  Social events and mixers
+                </div>
+              </div>
+              <div class="prog-price-row">
+                <span class="prog-price">P280</span>
+                <span class="prog-per">/ month</span>
+              </div>
+              <button
+                class="prog-btn prog-btn-solid"
+                onclick="window.location = 'contact.html'"
+              >
+                Enrol now
+              </button>
+            </div>
+          </div>
+
+          <!-- Elite -->
+          <div class="prog-card reveal">
+            <div class="prog-header">
+              <div class="prog-tag">Elite</div>
+              <div class="prog-icon"><i class="fas fa-star"></i></div>
+              <div class="prog-name">Elite Programme</div>
+              <div class="prog-ages">
+                Competitive players &middot; By assessment
+              </div>
+            </div>
+            <div class="prog-body">
+              <p class="prog-desc">
+                A high-performance programme for serious competitors. Combines
+                intensive one-on-one coaching with data-driven performance
+                tracking and competition prep.
+              </p>
+              <div class="prog-features">
+                <div class="prog-feature">
+                  <div class="prog-check"><i class="fas fa-check"></i></div>
+                  1-on-1 coaching sessions
+                </div>
+                <div class="prog-feature">
+                  <div class="prog-check"><i class="fas fa-check"></i></div>
+                  Performance analytics
+                </div>
+                <div class="prog-feature">
+                  <div class="prog-check"><i class="fas fa-check"></i></div>
+                  Priority court booking
+                </div>
+                <div class="prog-feature">
+                  <div class="prog-check"><i class="fas fa-check"></i></div>
+                  Competition travel support
+                </div>
+              </div>
+              <div class="prog-price-row">
+                <span class="prog-price">P480</span>
+                <span class="prog-per">/ month</span>
+              </div>
+              <button
+                class="prog-btn prog-btn-outline"
+                onclick="window.location = 'contact.html'"
+              >
+                Apply now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Comparison table -->
+        <div class="compare-wrap reveal">
+          <div style="padding: 20px 20px 0">
+            <div class="compare-label">Compare programmes at a glance</div>
+          </div>
+          <div class="compare-row hdr">
+            <div class="compare-cell">Feature</div>
+            <div class="compare-cell">Junior</div>
+            <div class="compare-cell">Adult</div>
+          </div>
+          <div class="compare-row">
+            <div class="compare-cell feature">Court access</div>
+            <div class="compare-cell">3x / week</div>
+            <div class="compare-cell">Unlimited</div>
+          </div>
+          <div class="compare-row">
+            <div class="compare-cell feature">Group coaching</div>
+            <div class="compare-cell">
+              <span class="check-yes">&#10003;</span>
+            </div>
+            <div class="compare-cell">
+              <span class="check-yes">&#10003;</span>
+            </div>
+          </div>
+          <div class="compare-row">
+            <div class="compare-cell feature">Equipment provided</div>
+            <div class="compare-cell">
+              <span class="check-yes">&#10003;</span>
+            </div>
+            <div class="compare-cell">
+              <span class="check-no">&mdash;</span>
+            </div>
+          </div>
+          <div class="compare-row">
+            <div class="compare-cell feature">Tournament entry</div>
+            <div class="compare-cell">
+              <span class="check-no">&mdash;</span>
+            </div>
+            <div class="compare-cell">
+              <span class="check-yes">&#10003;</span>
+            </div>
+          </div>
+          <div class="compare-row">
+            <div class="compare-cell feature">Holiday camps</div>
+            <div class="compare-cell">
+              <span class="check-yes">&#10003;</span>
+            </div>
+            <div class="compare-cell">
+              <span class="check-no">&mdash;</span>
+            </div>
+          </div>
+          <div class="compare-row">
+            <div class="compare-cell feature">Social events</div>
+            <div class="compare-cell">
+              <span class="check-no">&mdash;</span>
+            </div>
+            <div class="compare-cell">
+              <span class="check-yes">&#10003;</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--COACHING METHODOLOGY -->
+    <section class="methodology">
+      <div class="container">
+        <div class="section-label">How we coach</div>
+        <h2 class="section-title">Our coaching methodology</h2>
+        <p class="section-sub">
+          Every programme at Agile Ballers is built on a proven framework that
+          develops the whole player — technically, physically, and mentally.
+        </p>
+
+        <div class="method-grid">
+          <div class="method-card reveal">
+            <div class="method-num">01</div>
+            <div class="method-title">Assess &amp; Baseline</div>
+            <p class="method-text">
+              Every new member starts with a skills assessment. This gives our
+              coaches a clear picture of your current level and helps us place
+              you in the right programme and group.
+            </p>
+          </div>
+          <div class="method-card reveal">
+            <div class="method-num">02</div>
+            <div class="method-title">Structured Progression</div>
+            <p class="method-text">
+              Sessions follow a periodised curriculum with clear milestones.
+              Players progress through defined skill levels at their own pace
+              with coach-guided feedback.
+            </p>
+          </div>
+          <div class="method-card reveal">
+            <div class="method-num">03</div>
+            <div class="method-title">Technical Foundations</div>
+            <p class="method-text">
+              We emphasise correct technique from day one. Groundstrokes,
+              volleys, serve mechanics, and footwork patterns are drilled
+              consistently across all programmes.
+            </p>
+          </div>
+          <div class="method-card reveal">
+            <div class="method-num">04</div>
+            <div class="method-title">Match Play Integration</div>
+            <p class="method-text">
+              Practice sessions are regularly supplemented with supervised match
+              play. Playing under realistic conditions accelerates learning and
+              builds competitive confidence.
+            </p>
+          </div>
+          <div class="method-card reveal">
+            <div class="method-num">05</div>
+            <div class="method-title">Physical Conditioning</div>
+            <p class="method-text">
+              Tennis-specific fitness — agility, speed, stamina, and strength —
+              is built into every programme to reduce injury risk and improve
+              on-court performance.
+            </p>
+          </div>
+          <div class="method-card reveal">
+            <div class="method-num">06</div>
+            <div class="method-title">Mental Performance</div>
+            <p class="method-text">
+              We teach players how to compete mentally — managing pressure,
+              staying focused, and building the resilience needed to perform
+              when it matters most.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--FQ -->
+    <section class="faq">
+      <div class="container">
+        <div class="section-label">FAQ</div>
+        <h2 class="section-title">Frequently asked questions</h2>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button class="faq-question" aria-expanded="true">
+              <span class="faq-q-text"
+                >Do I need my own equipment to join?</span
+              >
+              <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Junior members have all equipment provided as part of their
+                programme. Adult and Elite members are expected to bring their
+                own racket, but court equipment and balls are supplied by the
+                club during all sessions.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span class="faq-q-text"
+                >Can I join mid-year or do I have to wait for a new
+                intake?</span
+              >
+              <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                We accept new members on a rolling basis throughout the year.
+                Once you submit your membership enquiry, our team will arrange a
+                skills assessment and place you in an appropriate group within
+                two weeks.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span class="faq-q-text"
+                >How do I qualify for the Elite programme?</span
+              >
+              <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                The Elite programme is open to players who demonstrate an
+                intermediate-to-advanced skill level during assessment. Some
+                players join directly, while others progress into it from the
+                Adult programme after 6–12 months of development.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span class="faq-q-text">What happens if I miss sessions?</span>
+              <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                We understand that life gets busy. Adult members can make up
+                missed sessions by attending any open session during the same
+                week. Junior absences should be communicated to your coach in
+                advance where possible.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span class="faq-q-text"
+                >Is there a registration or joining fee?</span
+              >
+              <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Yes, there is a once-off registration fee of P100 for all new
+                members. This covers your initial assessment, club membership
+                card, and administration. Monthly fees begin from the first
+                session date.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--CTA STRIP-->
+    <div class="cta-strip">
+      <div class="container">
+        <div>
+          <div class="cta-strip-text">
+            Not sure which programme is right for you?
+          </div>
+          <div class="cta-strip-sub">
+            Contact us and we'll help you find the perfect fit.
+          </div>
+        </div>
+        <a href="contact.html" class="btn btn-dark">Get in touch</a>
+      </div>
+    </div>
+
+    <!--FOOTER-->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand-name">Agile Ballers</div>
+            <p class="footer-brand-desc">
+              Gaborone's home of tennis. Building champions, one rally at a time
+              since 2018.
+            </p>
+          </div>
+          <div>
+            <div class="footer-col-title">Navigate</div>
+            <a href="index.html" class="footer-link">Home</a>
+            <a href="about.html" class="footer-link">About</a>
+            <a href="program.html" class="footer-link">Programs</a>
+            <a href="facility.html" class="footer-link">Facilities</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </div>
+          <div>
+            <div class="footer-col-title">Membership</div>
+            <a href="program.html" class="footer-link">Junior plan</a>
+            <a href="program.html" class="footer-link">Adult plan</a>
+            <a href="program.html" class="footer-link">Elite plan</a>
+          </div>
+          <div>
+            <div class="footer-col-title">Contact</div>
+            <span class="footer-link">Gaborone, Botswana</span>
+            <a href="#" class="footer-link"
+              >info@agileballers.bw</a
+            >
+            <a href="#" class="footer-link">+267 71 000 000</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span class="footer-copy"
+            >&copy; 2026 Agile Ballers Tennis Club. All rights reserved.</span
+          >
+          <div class="footer-socials">
+            <a href="#" class="footer-social" aria-label="Facebook"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" class="footer-social" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" class="footer-social" aria-label="Twitter"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a href="#" class="footer-social" aria-label="WhatsApp"
+              ><i class="fab fa-whatsapp"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+      // Navbar scroll shadow
+      const navbar = document.getElementById("navbar");
+      window.addEventListener("scroll", () => {
+        navbar.classList.toggle("scrolled", window.scrollY > 20);
+      });
+
+      // Hamburger menu
+      const hamburger = document.getElementById("hamburger");
+      const navMobile = document.getElementById("nav-mobile");
+      hamburger.addEventListener("click", () => {
+        navMobile.classList.toggle("open");
+      });
+
+      // FAQ accordion
+      document.querySelectorAll(".faq-question").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const item = btn.closest(".faq-item");
+          const isOpen = item.classList.contains("open");
+          // close all
+          document
+            .querySelectorAll(".faq-item")
+            .forEach((i) => i.classList.remove("open"));
+          // open clicked if it was closed
+          if (!isOpen) item.classList.add("open");
+          btn.setAttribute("aria-expanded", !isOpen);
+        });
+      });
+
+      // Scroll reveal
+      const revealEls = document.querySelectorAll(".reveal");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const siblings =
+                entry.target.parentElement.querySelectorAll(".reveal");
+              const idx = Array.from(siblings).indexOf(entry.target);
+              entry.target.style.transitionDelay = `${idx * 80}ms`;
+              entry.target.classList.add("visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1 },
+      );
+
+      revealEls.forEach((el) => observer.observe(el));
+    </script>
+  </body>
+</html>
